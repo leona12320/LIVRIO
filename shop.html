@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book Grid</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #fafafa;
+      margin: 0;
+      padding: 0;
+    }
+
+    h2 {
+      text-align: center;
+      margin-top: 30px;
+      color: #d4a017;
+      font-size: 28px;
+      font-weight: bold;
+    }
+
+    .filters {
+      text-align: center;
+      margin: 20px 0;
+      font-size: 16px;
+    }
+
+    .filters label {
+      margin-right: 15px;
+      cursor: pointer;
+    }
+
+    .book-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 25px;
+      max-width: 1100px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    .book-card {
+      background: #fff;
+      border-radius: 10px;
+      padding: 15px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      text-align: center;
+      transition: 0.3s ease;
+    }
+
+    .book-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .book-card img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+
+    .book-title {
+      font-size: 16px;
+      font-weight: bold;
+      margin: 10px 0 5px;
+    }
+
+    .book-author {
+      color: #555;
+      font-size: 14px;
+    }
+
+    .price {
+      margin: 8px 0;
+      font-size: 14px;
+    }
+
+    .btn {
+      background-color: #d4a017;
+      border: none;
+      padding: 8px 12px;
+      border-radius: 6px;
+      cursor: pointer;
+      color: #fff;
+      font-size: 14px;
+    }
+
+    .btn:hover {
+      background-color: #b38a12;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Explore All Books Here</h2>
+
+  <div class="filters">
+    <label><input type="checkbox"> All</label>
+    <label><input type="checkbox"> Novel</label>
+    <label><input type="checkbox"> Translations</label>
+    <label><input type="checkbox"> Kids' Stories</label>
+  </div>
+
+  <div class="book-grid">
+    <div class="book-card">
+      <img src="https://jamesclear.com/wp-content/uploads/2025/06/atomic-habits-dots.png" alt="Atomic Habits">
+      <div class="book-title">Atomic Habits</div>
+      <div class="book-author">James Clear</div>
+      <div class="price">Rs. 799/-</div>
+      <button class="btn">Add to Cart</button>
+    </div>
+
+    <div class="book-card">
+      <img src="https://m.media-amazon.com/images/I/71qR+kG+43L.jpg" alt="Metamorphosis">
+      <div class="book-title">Franz Kafka</div>
+      <div class="book-author">---</div>
+      <div class="price">Rs. 350/-</div>
+      <button class="btn">Add to Cart</button>
+    </div>
+
+    <div class="book-card">
+      <img src="https://m.media-amazon.com/images/I/41y8H3QmVqL._AC_UF1000,1000_QL80_.jpg" alt="Manjula">
+      <div class="book-title">Fyodor Dostoevsky</div>
+      <div class="book-author">---</div>
+      <div class="price">Rs. 299/-</div>
+      <button class="btn">Add to Cart</button>
+    </div>
+
+    <div class="book-card">
+      <img src="https://m.media-amazon.com/images/I/91JGwQlnu7L.jpg" alt="The Book Thief">
+      <div class="book-title">The Book Thief</div>
+      <div class="book-author">Markus Zusak</div>
+      <div class="price">Rs. 900/-</div>
+      <button class="btn">Add to Cart</button>
+    </div>
+
+    <div class="book-card">
+      <img src="https://m.media-amazon.com/images/I/71HJj3XmheL.jpg" alt="Rich Dad Poor Dad">
+      <div class="book-title">Rich Dad Poor Dad</div>
+      <div class="book-author">Robert Kiyosaki</div>
+      <div class="price">Rs. 550/-</div>
+      <button class="btn">Add to Cart</button>
+    </div>
+
+    <div class="book-card">
+      <img src="https://m.media-amazon.com/images/I/81YRlhnJvgL._AC_UF1000,1000_QL80_.jpg" alt="Famous Five">
+      <div class="book-title">The Famous 5</div>
+      <div class="book-author">---</div>
+      <div class="price">Rs. 400/-</div>
+      <button class="btn">Add to Cart</button>
+    </div>
+
+    <div class="book-card">
+      <img src="https://m.media-amazon.com/images/I/71YJet75sxL.jpg" alt="Twisted Love">
+      <div class="book-title">Twisted Love</div>
+      <div class="book-author">Ana Huang</div>
+      <div class="price">Rs. 850/-</div>
+      <button class="btn">Add to Cart</button>
+    </div>
+
+    <div class="book-card">
+      <img src="https://m.media-amazon.com/images/I/91868k2+gUL.jpg" alt="Verity">
+      <div class="book-title">Verity</div>
+      <div class="book-author">---</div>
+      <div class="price">Rs. 300/-</div>
+      <button class="btn">Add to Cart</button>
+    </div>
+
+  </div>
+
+</body>
+</html>
